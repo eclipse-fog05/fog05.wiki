@@ -12,6 +12,10 @@ To interact with the nodes deployed you can use the fos cli interface
 
     optional arguments:
     -h, --help            show this help message and exit
+
+Start a node
+
+    $ fos start -p <path_to_plugins> [-v to get verbose output]
     
 List all nodes:
 
