@@ -5,6 +5,9 @@ For the agent installation you need:
 - [Python Cyclone DDS API Bindings](https://github.com/atolab/python-cdds)
 - [DStore API](https://github.com/atolab/python-dstore)
 
+You can download from [here](https://drive.google.com/open?id=1gfLtGMm76Z5SirOQHAjovz75DrkAqmEH)
+the compressed file that contains the deb packages for your architecture (x86_64 or ARM)
+
 ---
 
 Configuration Dependency:
