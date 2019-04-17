@@ -26,7 +26,7 @@ List all networks:
 
     $ fos fim network list
     
-Simple lifecycle of an fdu entity:
+Simple lifecycle of an fdu:
 
     $ fos fim fdu onboard -d <path to fdu descriptor>
     $ fos fim fdu define -n <nodeuuid> -f <fdu uuid> 
