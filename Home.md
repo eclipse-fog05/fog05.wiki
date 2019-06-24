@@ -7,10 +7,11 @@ Some [introduction](https://github.com/eclipse/fog05/blob/master/Introduction.md
 And also:
 #### Plugins
 
-All the components of fog05 can be extended by plugins, there are interfaces that can be used for the implementation of the plugins, these interface [defined here](https://github.com/eclipse/fog05/tree/master/fog05/interfaces) are for
+All the components of fog05 can be extended by plugins, there are interfaces that can be used for the implementation of the plugins, these interface [defined here](https://github.com/eclipse/fog05/tree/master/src/api/python/api/fog05/interfaces) are for
 
 - OS Plugins
-- Deployable units (Runtime) plugins
+- Runtime plugins
+- FDUs
 - Network provisioning plguins
 - Monitoring Plugins
 - Resoruce Managment (Orchestration)
