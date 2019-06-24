@@ -20,7 +20,7 @@ All the components of fog05 can be extended by plugins, there are interfaces tha
 
 To interact with fog05 you can use:
 - [Python3 API](https://atolab.github.io/fog05-doc/fog05.html#module-fog05.fimapi)
-- CLI interface
+- [CLI interface](https://github.com/eclipse/fog05/wiki/CLI-Interface)
 
 
 
