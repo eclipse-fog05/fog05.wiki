@@ -96,9 +96,13 @@ system is capable to handle a new Atomic Entity (eg. memory, disk,network, accel
 instance running on two different systems, each instance as a different state, the source one is in 
 TAKING_OFF state and after migration will be destroyed so that instance will not be available anymore, the destination one is in LANDING state and after the migration will be in RUNNING state, for VM and Container the actual migration is handled by the underlaying hypervisor (eg. KVM or LXD) for microservices they should implement two callbacks:
 
-- beforeMigration() -> in which the microservice save is state and give them to the framework
-- afterMigration() -> called by the framework to restore the state
+- before_migration() -> in which the microservice save is state and give them to the framework
+- after_migration() -> called by the framework to restore the state
 
 ***
 
-All these state transitions can be executed using the [API](https://github.com/eclipse/fog05/wiki/fog05-Python-API) or the CLI interface
+All these state transitions can be executed using the [API](https://atolab.github.io/fog05-doc/fog05.html#module-fog05.fimapi) or the [CLI interface](https://github.com/eclipse/fog05/wiki/CLI-Interface)
+
+The detailed information model can be found here: 
+- [FDU](https://atolab.github.io/fog05-doc/im/fdud.html) 
+- [vNetwork](https://atolab.github.io/fog05-doc/im/vnetd.html)
